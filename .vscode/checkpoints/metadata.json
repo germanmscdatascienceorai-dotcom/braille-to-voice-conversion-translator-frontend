@@ -1,0 +1,10 @@
+{
+  "quick_2026-03-03T15-30-12": {
+    "timestamp": "2026-03-03T15-30-12",
+    "description": "Quick checkpoint",
+    "fileCount": 18,
+    "isIncremental": false,
+    "totalSize": 683695,
+    "incrementalSize": 683695
+  }
+}
